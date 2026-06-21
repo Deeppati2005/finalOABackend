@@ -1,0 +1,37 @@
+# Git
+.git
+.gitignore
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Runtime files
+*.pid
+*.seed
+*.lock
+
+# Documentation
+README.md
+docs/
+
+# Development files
+.env.local
+.env.development
+
+# Test files
+src/test/

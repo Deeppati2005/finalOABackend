@@ -1,0 +1,13 @@
+com\openacademy\backend\repository\TeacherRepositoryTest.class
+com\openacademy\backend\controller\TeacherControllerTest.class
+com\openacademy\backend\service\LoginServiceTest.class
+com\openacademy\backend\service\StudentRegisterServiceTest.class
+com\openacademy\backend\controller\StudentControllerTest.class
+com\openacademy\backend\repository\AdminRepositoryTest.class
+com\openacademy\backend\service\TeacherRegisterServiceTest.class
+com\openacademy\backend\integration\StudentFlowIT.class
+com\openacademy\backend\controller\AdminControllerTest.class
+com\openacademy\backend\BackendApplicationTests.class
+com\openacademy\backend\service\AdminRegisterServiceTest.class
+com\openacademy\backend\repository\StudentRepositoryTest.class
+com\openacademy\backend\repository\UserRepositoryTest.class
