@@ -14,9 +14,11 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
     @Override
     public void registerStompEndpoints(StompEndpointRegistry registry) {
         registry.addEndpoint("/ws").setAllowedOrigins(
-                "https://openacademycsbs.vercel.app"); // pure WebSocket
+                "https://openacademycsbs.vercel.app",
+                "http://localhost:5173"); // pure WebSocket
         registry.addEndpoint("/ws").setAllowedOrigins(
-                "https://openacademycsbs.vercel.app").withSockJS(); // fallback option
+                "https://openacademycsbs.vercel.app",
+                "http://localhost:5173").withSockJS(); // fallback option
     }
 
     @Override
